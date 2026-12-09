@@ -37,6 +37,15 @@ The agents are then chosen and configured to capture exactly that evidence, noth
 | Public-service or CSR targeting | Village / ward | Housing quality from imagery, facilities within reach, night lights |
 | Pre-visit planning for field teams | Any point | What is already known, so the field visit only checks the gaps |
 
+## Data availability and freshness
+
+The method is only as good as the open data in the area.
+
+- **Street-level imagery ages unevenly.** Dense city centres may have 2024-2025 panoramas, while small streets and rural areas may have nothing newer than several years, or nothing at all. That is why the photo agent has a hard age limit and says "no photo" instead of using old imagery.
+- **A nearby-places agent fills much of the gap.** Listing what is around each point (restaurants, supermarkets, schools, clinics, workshops) gives context even where there is no recent photo. Place listings have their own freshness problem: closed businesses often stay listed, so recent reviews or photos are used as a sign that a place is still active.
+- **Satellite views and building footprints** help judge housing density where imagery is missing, but need a per-area accuracy check.
+- **Confidence is reported, not hidden.** Each area gets a confidence level based on how many points have recent, verified evidence, so a reviewer knows where a field visit is still needed.
+
 ## Caveat
 
 Only the FTTH use has been run at scale (8,800 points). The examples above are design suggestions. Each new goal needs its own rule test on a sample, and its own check of how well open data matches the ground, before results are trusted.
