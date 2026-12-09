@@ -1,0 +1,52 @@
+{
+  "_note": "Fully synthetic demo data. Places, streets, ISPs and numbers are invented. The map is a schematic, not a real location.",
+  "areas": [
+    {
+      "id": "demo-a",
+      "name": "Example Area A",
+      "subtitle": "Dense urban neighbourhood (synthetic)",
+      "planned_homes": 420,
+      "wage_note": "Local minimum wage Rp 3.0 jt; target plan Rp 150-210 rb/month (5-7%, tax incl.)",
+      "night_lights": 7.8,
+      "isps": {"ISP One": "present (survey)", "ISP Two": "possible", "ISP Three": "present (social)", "ISP Four": "unclear"},
+      "social_price": "ISP One Rp 180-250 rb · ISP Three Rp 165-199 rb (indicative, 11/2026)",
+      "boundary": [[120,90],[880,80],[930,600],[160,630]],
+      "streets": [[[100,200],[950,190]],[[120,420],[950,400]],[[350,60],[360,650]],[[650,60],[640,650]]],
+      "points": [
+        {"point_id":"P1","xy":[220,195],"buildings_100m":48,"businesses_300m":26,"photo":"panorama","active_isps":3,"occupancy":"dense, 48 buildings within 100 m","places":"Grocery store, Mosque, Primary clinic","photo_cap":"Street View Mar 2025 (camera ~12 m from point)"},
+        {"point_id":"P2","xy":[480,192],"buildings_100m":41,"businesses_300m":22,"photo":"panorama","active_isps":3,"occupancy":"dense, 41 buildings within 100 m","places":"Laundry, Phone-credit kiosk","photo_cap":"Street View Mar 2025 (camera ~20 m from point)"},
+        {"point_id":"P3","xy":[780,190],"buildings_100m":33,"businesses_300m":18,"photo":"panorama","active_isps":3,"occupancy":"dense, 33 buildings within 100 m","places":"Bakery, Motorbike repair","photo_cap":"Street View Jun 2024 (camera ~31 m from point)"},
+        {"point_id":"P4","xy":[355,300],"buildings_100m":29,"businesses_300m":15,"photo":"place","active_isps":3,"occupancy":"medium, 29 buildings within 100 m","places":"Pharmacy, Small mosque","photo_cap":"Near Pharmacy (~64 m) · place photo Aug 2025, exterior"},
+        {"point_id":"P5","xy":[645,300],"buildings_100m":36,"businesses_300m":21,"photo":"panorama","active_isps":3,"occupancy":"dense, 36 buildings within 100 m","places":"Coffee stall, Mini market","photo_cap":"Street View Mar 2025 (camera ~8 m from point)"},
+        {"point_id":"P6","xy":[250,412],"buildings_100m":30,"businesses_300m":19,"photo":"panorama","active_isps":3,"nearby_landuse":{"school":22},"occupancy":"dense, 30 buildings within 100 m","places":"Elementary school, Stationery shop","photo_cap":"Street View Mar 2025 (camera ~15 m from point)"},
+        {"point_id":"P7","xy":[520,408],"buildings_100m":44,"businesses_300m":24,"photo":"panorama","active_isps":3,"occupancy":"dense, 44 buildings within 100 m","places":"Barber, Warung, Tailor","photo_cap":"Street View Mar 2025 (camera ~18 m from point)"},
+        {"point_id":"P8","xy":[820,402],"buildings_100m":22,"businesses_300m":11,"photo":"place","active_isps":3,"occupancy":"medium, 22 buildings within 100 m","places":"Guest house","photo_cap":"Near Guest house (~90 m) · place photo Jan 2025, exterior"},
+        {"point_id":"P9","xy":[360,540],"buildings_100m":0,"businesses_300m":0,"photo":"none","active_isps":3,"occupancy":"field survey: 80% occupied","places":"field survey","photo_cap":"Field survey point (kept as is)","field_survey":{"occupancy_pct":80,"can_afford":true,"door_to_door":true}},
+        {"point_id":"P10","xy":[640,560],"buildings_100m":27,"businesses_300m":14,"photo":"panorama","active_isps":3,"occupancy":"medium, 27 buildings within 100 m","places":"Futsal court, Food stall","photo_cap":"Street View Jun 2024 (camera ~26 m from point)"}
+      ]
+    },
+    {
+      "id": "demo-b",
+      "name": "Example Area B",
+      "subtitle": "Semi-rural edge with farmland (synthetic)",
+      "planned_homes": 260,
+      "wage_note": "Local minimum wage Rp 2.8 jt; target plan Rp 140-196 rb/month (5-7%, tax incl.)",
+      "night_lights": 4.1,
+      "isps": {"ISP One": "possible", "ISP Two": "unclear", "ISP Three": "absent", "ISP Four": "unclear"},
+      "social_price": "ISP One Rp 175-230 rb (indicative, 11/2026)",
+      "boundary": [[100,120],[860,100],[900,620],[140,600]],
+      "streets": [[[80,260],[920,280]],[[420,80],[460,640]]],
+      "fields": [[[560,360],[880,370],[890,600],[560,600]]],
+      "points": [
+        {"point_id":"P1","xy":[200,262],"buildings_100m":24,"businesses_300m":9,"photo":"panorama","active_isps":1,"occupancy":"medium, 24 buildings within 100 m","places":"Village office, Warung","photo_cap":"Street View Apr 2024 (camera ~21 m from point)"},
+        {"point_id":"P2","xy":[330,266],"buildings_100m":17,"businesses_300m":6,"photo":"place","active_isps":1,"occupancy":"medium, 17 buildings within 100 m","places":"Mosque, Grocery","photo_cap":"Near Grocery (~55 m) · place photo Sep 2025, exterior"},
+        {"point_id":"P3","xy":[440,180],"buildings_100m":12,"businesses_300m":4,"photo":"none","active_isps":1,"visual_class":"medium","occupancy":"medium (satellite check), 12 buildings within 100 m","places":"Rice mill","photo_cap":"No photo available"},
+        {"point_id":"P4","xy":[600,272],"buildings_100m":9,"businesses_300m":3,"photo":"none","active_isps":1,"visual_class":"medium","occupancy":"medium (satellite check), 9 buildings within 100 m","places":"none within 150 m","photo_cap":"No photo available"},
+        {"point_id":"P5","xy":[790,276],"buildings_100m":5,"businesses_300m":1,"photo":"none","active_isps":1,"visual_class":"sparse","occupancy":"sparse (satellite check), 5 buildings within 100 m","places":"none within 150 m","photo_cap":"No photo available"},
+        {"point_id":"P6","xy":[450,420],"buildings_100m":19,"businesses_300m":5,"photo":"place","active_isps":1,"occupancy":"medium, 19 buildings within 100 m","places":"Primary school","photo_cap":"Near Primary school (~70 m) · place photo May 2025, exterior"},
+        {"point_id":"P7","xy":[620,440],"buildings_100m":14,"businesses_300m":3,"photo":"none","active_isps":1,"nearby_landuse":{"rice_field":25},"visual_class":"medium","occupancy":"medium (satellite check), 14 buildings within 100 m","places":"none within 150 m","photo_cap":"No photo available"},
+        {"point_id":"P8","xy":[300,520],"buildings_100m":0,"businesses_300m":0,"photo":"none","active_isps":1,"occupancy":"field survey: 30% occupied","places":"field survey","photo_cap":"Field survey point (kept as is)","field_survey":{"occupancy_pct":30,"can_afford":true,"door_to_door":true}}
+      ]
+    }
+  ]
+}

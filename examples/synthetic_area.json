@@ -1,0 +1,15 @@
+{
+  "_note": "Fully synthetic. Not a real place, not real counts.",
+  "area": "Example Area 01",
+  "points": [
+    {"point_id": "P1", "buildings_100m": 42, "businesses_300m": 23, "photo": "panorama", "active_isps": 3},
+    {"point_id": "P2", "buildings_100m": 31, "businesses_300m": 12, "photo": "panorama", "active_isps": 3},
+    {"point_id": "P3", "buildings_100m": 18, "businesses_300m": 7,  "photo": "place",    "active_isps": 3},
+    {"point_id": "P4", "buildings_100m": 11, "businesses_300m": 4,  "photo": "none",     "active_isps": 3, "visual_class": "medium"},
+    {"point_id": "P5", "buildings_100m": 6,  "businesses_300m": 2,  "photo": "none",     "active_isps": 3, "visual_class": "sparse"},
+    {"point_id": "P6", "buildings_100m": 35, "businesses_300m": 20, "photo": "panorama", "active_isps": 3, "nearby_landuse": {"cemetery": 20}},
+    {"point_id": "P7", "buildings_100m": 25, "businesses_300m": 9,  "photo": "place",    "active_isps": 3, "nearby_landuse": {"rice_field": 60}},
+    {"point_id": "P8", "buildings_100m": 0,  "businesses_300m": 0,  "photo": "none",     "active_isps": 3,
+     "field_survey": {"occupancy_pct": 75, "can_afford": true, "door_to_door": true}}
+  ]
+}

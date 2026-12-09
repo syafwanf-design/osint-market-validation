@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demo dossier · Example Area B</title>
+<style>
+:root{--ink:#1f2933;--mut:#5f6b76;--line:#dde3e8;--acc:#0f766e;--ok:#15803d;--no:#c2410c;--bg:#f4f6f8}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 system-ui,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+.wrap{max-width:1180px;margin:0 auto;padding:20px}
+.banner{background:#fff7e6;border:1px solid #f5c26b;padding:8px 12px;border-radius:8px;font-size:13px;margin-bottom:14px}
+header h1{margin:0;font-size:24px}header p{margin:2px 0 0;color:var(--mut)}
+.grid{display:grid;grid-template-columns:1.1fr .9fr;gap:16px;margin-top:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.card h2{font-size:15px;margin:0 0 10px;color:var(--acc);text-transform:uppercase;letter-spacing:.04em}
+.kv{width:100%;border-collapse:collapse}.kv th{text-align:left;color:var(--mut);font-weight:500;width:42%;padding:4px 0;vertical-align:top}.kv td{padding:4px 0}
+.score{display:flex;align-items:center;gap:16px;margin-bottom:8px}.big{font-size:44px;font-weight:700}.grade{font-size:20px;font-weight:700;background:var(--acc);color:#fff;border-radius:8px;padding:4px 12px}
+.sc{width:100%;border-collapse:collapse}.sc th{text-align:left;font-weight:500;padding:3px 0;width:42%}.sc td{padding:3px 4px}
+.bar{background:#e6ecef;border-radius:4px;height:9px}.bar span{display:block;height:9px;border-radius:4px;background:var(--acc)}
+svg.map{width:100%;height:auto;background:#eef3ea;border-radius:8px}
+.bd{fill:rgba(15,118,110,.06);stroke:var(--acc);stroke-width:3;stroke-dasharray:10 6}.st{fill:none;stroke:#fff;stroke-width:16;stroke-linecap:round}
+.fld{fill:#d9e8b8;stroke:#b7cc8a}.pin{cursor:pointer}.pin circle{stroke:#fff;stroke-width:3}.pin circle.ok{fill:var(--ok)}.pin circle.no{fill:var(--no)}.pin circle.fs{stroke:#1d4ed8;stroke-width:4}
+.pin text{fill:#fff;font-size:17px;font-weight:700;text-anchor:middle;pointer-events:none}.pin.sel circle{r:25}.pin.rm circle{opacity:.6}
+.legend{font-size:12px;color:var(--mut);margin-top:6px}.legend b{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 4px 0 10px}
+.ph{width:100%;border-radius:8px}.nophoto{background:#eceff1;border-radius:8px;padding:40px 10px;text-align:center;color:var(--mut)}
+.cap{font-size:12px;color:var(--mut);margin:6px 0 10px}
+.tag{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;color:#fff}.tag.ok{background:var(--ok)}.tag.no{background:var(--no)}
+.btns button{border:1px solid var(--line);background:#fff;border-radius:6px;padding:6px 14px;margin-right:6px;cursor:pointer;font-weight:600}
+.btns button.on.take{background:var(--ok);color:#fff}.btns button.on.remove{background:var(--no);color:#fff}
+table.pts{width:100%;border-collapse:collapse;font-size:13px}table.pts th,table.pts td{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left}table.pts tr{cursor:pointer}table.pts tr.sel{background:#eef7f6}
+.review label{display:block;margin:4px 0}textarea{width:100%;min-height:60px;border:1px solid var(--line);border-radius:6px;padding:6px}
+.review button{background:var(--acc);color:#fff;border:0;border-radius:6px;padding:8px 16px;font-weight:600;cursor:pointer;margin-top:8px}
+footer{color:var(--mut);font-size:12px;margin-top:18px}a{color:var(--acc)}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
+<div class="banner"><b>Synthetic demo.</b> All names, numbers, ISPs and the map are invented to show the dossier format. Real dossiers use a satellite/OSM basemap and embedded, verified photos. <a href="index.html">All demos</a></div>
+<header><h1>Area dossier · Example Area B</h1><p>Semi-rural edge with farmland (synthetic)</p></header>
+<div class="grid">
+ <div class="card"><h2>Map</h2>
+  <svg class="map" viewBox="0 0 1000 700"><polygon points="560,360 880,370 890,600 560,600" class="fld"/><polygon points="100,120 860,100 900,620 140,600" class="bd"/><polyline points="80,260 920,280" class="st"/><polyline points="420,80 460,640" class="st"/><g class="pin" data-i="0" tabindex="0"><circle cx="200" cy="262" r="20" class="ok"/><text x="200" y="268">1</text></g><g class="pin" data-i="1" tabindex="0"><circle cx="330" cy="266" r="20" class="ok"/><text x="330" y="272">2</text></g><g class="pin" data-i="2" tabindex="0"><circle cx="440" cy="180" r="20" class="no"/><text x="440" y="186">3</text></g><g class="pin" data-i="3" tabindex="0"><circle cx="600" cy="272" r="20" class="no"/><text x="600" y="278">4</text></g><g class="pin" data-i="4" tabindex="0"><circle cx="790" cy="276" r="20" class="no"/><text x="790" y="282">5</text></g><g class="pin" data-i="5" tabindex="0"><circle cx="450" cy="420" r="20" class="ok"/><text x="450" y="426">6</text></g><g class="pin" data-i="6" tabindex="0"><circle cx="620" cy="440" r="20" class="no"/><text x="620" y="446">7</text></g><g class="pin" data-i="7" tabindex="0"><circle cx="300" cy="520" r="20" class="no fs"/><text x="300" y="526">8</text></g></svg>
+  <div class="legend">Click a point.<b style="background:var(--ok)"></b>Recommended<b style="background:var(--no)"></b>Not recommended<b style="background:#fff;border:3px solid #1d4ed8"></b>Field survey point (kept as is)</div>
+ </div>
+ <div class="card" id="panel"><h2>Point detail</h2><p style="color:var(--mut)">Select a point on the map or in the table.</p></div>
+ <div class="card"><h2>Area score</h2>
+  <div class="score"><span class="big">50</span><span class="grade">Grade C</span><span>Confidence: <b>Medium</b> (50% of points verified)</span></div>
+  <table class="sc"><tr><th>Geo &amp; residential</th><td><div class="bar"><span style="width:46%"></span></div></td><td>11.5/25</td></tr><tr><th>Photo &amp; data freshness</th><td><div class="bar"><span style="width:50%"></span></div></td><td>12.5/25</td></tr><tr><th>Socio-economic</th><td><div class="bar"><span style="width:22%"></span></div></td><td>4.4/20</td></tr><tr><th>ISP competition</th><td><div class="bar"><span style="width:85%"></span></div></td><td>17/20</td></tr><tr><th>Night lights</th><td><div class="bar"><span style="width:41%"></span></div></td><td>4.1/10</td></tr></table>
+  <p class="cap">Component weights are illustrative for this demo.</p>
+ </div>
+ <div class="card"><h2>Area facts</h2><table class="kv">
+  <tr><th>Planned homes</th><td>260</td></tr>
+  <tr><th>Points</th><td>8 (3 recommended, 5 not recommended)</td></tr>
+  <tr><th>Affordability</th><td>Local minimum wage Rp 2.8 jt; target plan Rp 140-196 rb/month (5-7%, tax incl.)</td></tr>
+  <tr><th>Competitors</th><td>ISP One: possible · ISP Two: unclear · ISP Three: absent · ISP Four: unclear</td></tr>
+  <tr><th>Competitor prices (social)</th><td>ISP One Rp 175-230 rb (indicative, 11/2026)</td></tr>
+  <tr><th>Night-light index</th><td>4.1 / 10</td></tr></table></div>
+</div>
+<div class="card" style="margin-top:16px"><h2>Decision per point</h2>
+<table class="pts"><thead><tr><th>Point</th><th>Source</th><th>Agent label</th><th>Commercial score</th><th>Reason</th><th>Reviewer</th></tr></thead><tbody><tr data-i="0"><td>P1</td><td>OSINT</td><td><span class="tag ok">Recommended</span></td><td>70</td><td>commercial score 70</td><td class="dec">–</td></tr><tr data-i="1"><td>P2</td><td>OSINT</td><td><span class="tag ok">Recommended</span></td><td>65</td><td>commercial score 65</td><td class="dec">–</td></tr><tr data-i="2"><td>P3</td><td>OSINT</td><td><span class="tag no">Not recommended</span></td><td>51</td><td>commercial score 51 &lt; 55</td><td class="dec">–</td></tr><tr data-i="3"><td>P4</td><td>OSINT</td><td><span class="tag no">Not recommended</span></td><td>51</td><td>commercial score 51 &lt; 55</td><td class="dec">–</td></tr><tr data-i="4"><td>P5</td><td>OSINT</td><td><span class="tag no">Not recommended</span></td><td>27</td><td>sparse housing (satellite/photo check)</td><td class="dec">–</td></tr><tr data-i="5"><td>P6</td><td>OSINT</td><td><span class="tag ok">Recommended</span></td><td>65</td><td>commercial score 65</td><td class="dec">–</td></tr><tr data-i="6"><td>P7</td><td>OSINT</td><td><span class="tag no">Not recommended</span></td><td>51</td><td>rice field (~25 m)</td><td class="dec">–</td></tr><tr data-i="7"><td>P8</td><td>Field survey</td><td><span class="tag no">Not recommended</span></td><td>–</td><td>field survey: occupancy below 40% or not assessable</td><td class="dec">–</td></tr></tbody></table></div>
+<div class="card review" style="margin-top:16px"><h2>Area review</h2>
+ <p id="prog" class="cap"></p>
+ <label><input type="radio" name="ap" value="approve"> Approve area</label>
+ <label><input type="radio" name="ap" value="reject"> Do not approve</label>
+ <textarea id="note" placeholder="Reviewer note"></textarea>
+ <button id="exp">Download decision (JSON)</button>
+</div>
+<footer>Built with <a href="https://github.com/syafwanf-design/osint-market-validation">osint-market-validation</a> demo generator · synthetic data only.</footer>
+</div>
+<script>
+const D=[{"id": "P1", "x": 200, "y": 262, "ok": true, "reason": "commercial score 70", "score": 70, "field": false, "photo": "panorama", "cap": "Street View Apr 2024 (camera ~21 m from point)", "occ": "medium, 24 buildings within 100 m", "places": "Village office, Warung", "biz": 9, "svg": "<svg viewBox=\"0 0 400 220\" class=\"ph\" role=\"img\" aria-label=\"placeholder\">\n<rect width=\"400\" height=\"220\" fill=\"#cfe3f5\"/><rect y=\"150\" width=\"400\" height=\"70\" fill=\"#9aa3ab\"/>\n<rect x=\"30\" y=\"80\" width=\"90\" height=\"70\" fill=\"#e7c9a2\"/><polygon points=\"25,80 75,45 125,80\" fill=\"#b5523b\"/>\n<rect x=\"150\" y=\"95\" width=\"70\" height=\"55\" fill=\"#f0e6c8\"/><polygon points=\"145,95 185,65 225,95\" fill=\"#8a3d2f\"/>\n<rect x=\"250\" y=\"70\" width=\"110\" height=\"80\" fill=\"#d9d4cc\"/><rect x=\"265\" y=\"90\" width=\"25\" height=\"25\" fill=\"#7aa0bf\"/>\n<rect x=\"315\" y=\"90\" width=\"25\" height=\"25\" fill=\"#7aa0bf\"/><line x1=\"0\" y1=\"185\" x2=\"400\" y2=\"185\" stroke=\"#fff\" stroke-dasharray=\"18 12\" stroke-width=\"3\"/>\n<text x=\"200\" y=\"210\" text-anchor=\"middle\" font-size=\"11\" fill=\"#fff\">Synthetic placeholder \u00b7 P1 \u00b7 real dossier embeds the verified photo</text></svg>"}, {"id": "P2", "x": 330, "y": 266, "ok": true, "reason": "commercial score 65", "score": 65, "field": false, "photo": "place", "cap": "Near Grocery (~55 m) \u00b7 place photo Sep 2025, exterior", "occ": "medium, 17 buildings within 100 m", "places": "Mosque, Grocery", "biz": 6, "svg": "<svg viewBox=\"0 0 400 220\" class=\"ph\" role=\"img\" aria-label=\"placeholder\">\n<rect width=\"400\" height=\"220\" fill=\"#e9e2d6\"/><rect y=\"150\" width=\"400\" height=\"70\" fill=\"#9aa3ab\"/>\n<rect x=\"30\" y=\"80\" width=\"90\" height=\"70\" fill=\"#e7c9a2\"/><polygon points=\"25,80 75,45 125,80\" fill=\"#b5523b\"/>\n<rect x=\"150\" y=\"95\" width=\"70\" height=\"55\" fill=\"#f0e6c8\"/><polygon points=\"145,95 185,65 225,95\" fill=\"#8a3d2f\"/>\n<rect x=\"250\" y=\"70\" width=\"110\" height=\"80\" fill=\"#d9d4cc\"/><rect x=\"265\" y=\"90\" width=\"25\" height=\"25\" fill=\"#7aa0bf\"/>\n<rect x=\"315\" y=\"90\" width=\"25\" height=\"25\" fill=\"#7aa0bf\"/><line x1=\"0\" y1=\"185\" x2=\"400\" y2=\"185\" stroke=\"#fff\" stroke-dasharray=\"18 12\" stroke-width=\"3\"/>\n<text x=\"200\" y=\"210\" text-anchor=\"middle\" font-size=\"11\" fill=\"#fff\">Synthetic placeholder \u00b7 P2 \u00b7 real dossier embeds the verified photo</text></svg>"}, {"id": "P3", "x": 440, "y": 180, "ok": false, "reason": "commercial score 51 < 55", "score": 51, "field": false, "photo": "none", "cap": "No photo available", "occ": "medium (satellite check), 12 buildings within 100 m", "places": "Rice mill", "biz": 4, "svg": "<div class=\"nophoto\">No photo available<br><small>no recent panorama within 45 m and no usable place photo within 120 m</small></div>"}, {"id": "P4", "x": 600, "y": 272, "ok": false, "reason": "commercial score 51 < 55", "score": 51, "field": false, "photo": "none", "cap": "No photo available", "occ": "medium (satellite check), 9 buildings within 100 m", "places": "none within 150 m", "biz": 3, "svg": "<div class=\"nophoto\">No photo available<br><small>no recent panorama within 45 m and no usable place photo within 120 m</small></div>"}, {"id": "P5", "x": 790, "y": 276, "ok": false, "reason": "sparse housing (satellite/photo check)", "score": 27, "field": false, "photo": "none", "cap": "No photo available", "occ": "sparse (satellite check), 5 buildings within 100 m", "places": "none within 150 m", "biz": 1, "svg": "<div class=\"nophoto\">No photo available<br><small>no recent panorama within 45 m and no usable place photo within 120 m</small></div>"}, {"id": "P6", "x": 450, "y": 420, "ok": true, "reason": "commercial score 65", "score": 65, "field": false, "photo": "place", "cap": "Near Primary school (~70 m) \u00b7 place photo May 2025, exterior", "occ": "medium, 19 buildings within 100 m", "places": "Primary school", "biz": 5, "svg": "<svg viewBox=\"0 0 400 220\" class=\"ph\" role=\"img\" aria-label=\"placeholder\">\n<rect width=\"400\" height=\"220\" fill=\"#e9e2d6\"/><rect y=\"150\" width=\"400\" height=\"70\" fill=\"#9aa3ab\"/>\n<rect x=\"30\" y=\"80\" width=\"90\" height=\"70\" fill=\"#e7c9a2\"/><polygon points=\"25,80 75,45 125,80\" fill=\"#b5523b\"/>\n<rect x=\"150\" y=\"95\" width=\"70\" height=\"55\" fill=\"#f0e6c8\"/><polygon points=\"145,95 185,65 225,95\" fill=\"#8a3d2f\"/>\n<rect x=\"250\" y=\"70\" width=\"110\" height=\"80\" fill=\"#d9d4cc\"/><rect x=\"265\" y=\"90\" width=\"25\" height=\"25\" fill=\"#7aa0bf\"/>\n<rect x=\"315\" y=\"90\" width=\"25\" height=\"25\" fill=\"#7aa0bf\"/><line x1=\"0\" y1=\"185\" x2=\"400\" y2=\"185\" stroke=\"#fff\" stroke-dasharray=\"18 12\" stroke-width=\"3\"/>\n<text x=\"200\" y=\"210\" text-anchor=\"middle\" font-size=\"11\" fill=\"#fff\">Synthetic placeholder \u00b7 P6 \u00b7 real dossier embeds the verified photo</text></svg>"}, {"id": "P7", "x": 620, "y": 440, "ok": false, "reason": "rice field (~25 m)", "score": 51, "field": false, "photo": "none", "cap": "No photo available", "occ": "medium (satellite check), 14 buildings within 100 m", "places": "none within 150 m", "biz": 3, "svg": "<div class=\"nophoto\">No photo available<br><small>no recent panorama within 45 m and no usable place photo within 120 m</small></div>"}, {"id": "P8", "x": 300, "y": 520, "ok": false, "reason": "field survey: occupancy below 40% or not assessable", "score": null, "field": true, "photo": "none", "cap": "Field survey point (kept as is)", "occ": "field survey: 30% occupied", "places": "field survey", "biz": 0, "svg": "<div class=\"nophoto\">No photo available<br><small>no recent panorama within 45 m and no usable place photo within 120 m</small></div>"}];const dec={};
+D.forEach((d,i)=>{dec[i]=d.ok?'take':'remove'});
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+function prog(){const t=Object.values(dec).filter(v=>v==='take').length;$('#prog').textContent=`Reviewer decisions: ${t} take, ${D.length-t} remove (pre-filled from agent labels, change per point).`;
+ $$('table.pts tbody tr').forEach(tr=>{tr.querySelector('.dec').textContent=dec[tr.dataset.i]==='take'?'Take':'Remove'});
+ $$('.pin').forEach(g=>g.classList.toggle('rm',dec[g.dataset.i]==='remove'))}
+function show(i){const d=D[i];$$('.pin').forEach(g=>g.classList.toggle('sel',g.dataset.i==i));$$('table.pts tbody tr').forEach(r=>r.classList.toggle('sel',r.dataset.i==i));
+ $('#panel').innerHTML=`<h2>Point ${d.id}</h2>${d.svg}<div class="cap">${d.cap}</div>
+ <span class="tag ${d.ok?'ok':'no'}">${d.ok?'Recommended':'Not recommended'}</span> <span class="cap">${d.reason}</span>
+ <table class="kv"><tr><th>Source</th><td>${d.field?'Field survey (not changed by agents)':'OSINT agents'}</td></tr>
+ <tr><th>Occupancy</th><td>${d.occ}</td></tr><tr><th>Places of interest</th><td>${d.places}</td></tr>
+ ${d.field?'':`<tr><th>Businesses within 300 m</th><td>${d.biz}</td></tr><tr><th>Commercial score</th><td>${d.score} / 100</td></tr>`}
+ <tr><th>Links</th><td><span class="cap">Real dossier: Street View panorama + map coordinates (removed in demo)</span></td></tr></table>
+ <div class="btns"><button class="take ${dec[i]==='take'?'on':''}" data-v="take">Take</button><button class="remove ${dec[i]==='remove'?'on':''}" data-v="remove">Remove</button></div>`;
+ $$('#panel .btns button').forEach(b=>b.onclick=()=>{dec[i]=b.dataset.v;prog();show(i)})}
+$$('.pin').forEach(g=>{g.onclick=()=>show(+g.dataset.i);g.onkeydown=e=>{if(e.key==='Enter')show(+g.dataset.i)}});
+$$('table.pts tbody tr').forEach(r=>r.onclick=()=>show(+r.dataset.i));
+$('#exp').onclick=()=>{const ap=(document.querySelector('input[name=ap]:checked')||{}).value||null;
+ const out={area:"Example Area B",approval:ap,note:$('#note').value,points:D.map((d,i)=>({point:d.id,agent_label:d.ok?'recommended':'not_recommended',reviewer:dec[i]}))};
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(out,null,2)],{type:'application/json'}));a.download='decision_'+"demo-b"+'.json';a.click()};
+prog();show(0);
+</script></body></html>
