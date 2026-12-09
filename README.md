@@ -34,6 +34,10 @@ flowchart LR
   S[(Field survey data)] -. kept as is .-> G
 ```
 
+## Beyond FTTH
+
+The fibre rollout was the first use, but the method is goal-driven, not industry-specific. At the start of a survey the owner and analyst agree on the decision to be made, the unit of analysis, the evidence that would change that decision and the rules for judging it. The agents are then configured to capture exactly that evidence. The same building blocks (photo evidence, location context, competitor signals, per-point reasons, area score, QA gate, field data first) can support retail site selection, tower pre-screening, route planning, property due diligence or social-programme targeting. See [docs/adapting.md](docs/adapting.md). Only the FTTH use has been run at scale so far.
+
 ## Results (aggregate, as of December 2026)
 
 | Metric | Value |
@@ -66,6 +70,7 @@ Rebuild them with `python3 examples/build_demo.py`. Only a handful of examples a
 | [docs/method.md](docs/method.md) | The eight agents, inputs and outputs |
 | [docs/rules.md](docs/rules.md) | Photo, recommendation, competitor and QA rules |
 | [docs/workflow.md](docs/workflow.md) | End-to-end flow from data intake to approved list |
+| [docs/adapting.md](docs/adapting.md) | How to configure the agents for other survey goals |
 | [docs/results.md](docs/results.md) | Aggregate results, lessons, limitations |
 | [docs/data-handling.md](docs/data-handling.md) | What was kept private and why |
 | [src/osint_mv/](src/osint_mv/) | Reference implementation of the scoring rules (pure Python, no scraping) |
